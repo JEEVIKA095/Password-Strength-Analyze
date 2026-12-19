@@ -1,0 +1,113 @@
+
+/* General page styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Main container */
+.container {
+    background: white;
+    width: 90%;
+    max-width: 450px;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* Heading */
+h1 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 10px;
+    font-size: 26px;
+}
+
+p {
+    color: #666;
+    margin: 12px 0;
+    line-height: 1.5;
+}
+
+/* Input field */
+label {
+    display: block;
+    margin-top: 20px;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+input {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 16px;
+    outline: none;
+}
+
+input:focus {
+    border-color: #667eea;
+}
+
+/* Strength result */
+#strength {
+    margin-top: 18px;
+    font-weight: bold;
+    color: #333;
+}
+
+.progress {
+    width: 100%;
+    height: 10px;
+    background: #eee;
+    border-radius: 10px;
+    margin-top: 10px;
+    overflow: hidden;
+}
+
+#strength-bar {
+    width: 0%;
+    height: 100%;
+    background: #ccc;
+    transition: 0.3s;
+}
+
+/* Requirements */
+h3 {
+    margin-top: 22px;
+    margin-bottom: 12px;
+    color: #333;
+}
+
+ul {
+    list-style: none;
+}
+
+li {
+    margin: 10px 0;
+    color: #777;
+    font-size: 14px;
+}
+
+li.valid {
+    color: green;
+}
+
+/* Suggestions */
+#suggestions {
+    background: #f3f4ff;
+    padding: 12px;
+    border-radius: 8px;
+    font-size: 14px;
+}
